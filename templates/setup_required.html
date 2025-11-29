@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodboss - Setup Required</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 700px;
+            padding: 50px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+        
+        p {
+            font-size: 18px;
+            color: #6b7280;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .code-block {
+            background: #f7f9fc;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: left;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        .code-block code {
+            display: block;
+            margin-bottom: 10px;
+            color: #374151;
+        }
+        
+        .highlight {
+            color: #667eea;
+            font-weight: 600;
+        }
+        
+        .warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .warning strong {
+            color: #f59e0b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Goodboss Setup Required</h1>
+        
+        <p>Goodboss hasn't been deployed to OpenAI yet.</p>
+        
+        <div class="warning">
+            <strong>⚠️ Quick Setup:</strong> Open a terminal and run these commands
+        </div>
+        
+        <div class="code-block">
+            <code><span class="highlight">cd /Users/jimbeam/goodboss</span></code>
+            <code><span class="highlight">./quickstart.sh</span></code>
+        </div>
+        
+        <p>Or manually:</p>
+        
+        <div class="code-block">
+            <code><span class="highlight">cd /Users/jimbeam/goodboss</span></code>
+            <code><span class="highlight">source venv/bin/activate</span></code>
+            <code><span class="highlight">python3 deploy_goodboss.py create</span></code>
+        </div>
+        
+        <p style="margin-top: 30px;">Once deployed, refresh this page.</p>
+    </div>
+</body>
+</html>
+
